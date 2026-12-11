@@ -1,29 +1,8 @@
-# Descrición
+# IA Básica - A*
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+## Modificacións realizadas
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+- Reducín o tamaño do laberinto de 30x30 a 10x10, mantendo
+  a escala original.
+- Axustei a posición e a rotación inicial da cámara.
+- A mayores creei un CameraController.cs, para poder mover a cámara e que fose máis cómodo ver os resultados.
